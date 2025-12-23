@@ -1,0 +1,32 @@
+.totalBlock {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid #5f5e5e;
+    border-radius: 20px;
+    transition: .3s;
+}
+.totalSum {
+    margin: 10px 0;
+    color: rgb(116, 116, 116);
+}
+.totalSum span {
+    color: black
+}
+.orderBtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: floralwhite;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.orderBtn:hover {
+    background: rgb(255, 236, 222);
+}
+
+@media screen and (max-width: 767px) {
+    .totalBlock {
+        font-size: 14px;
+    }
+}

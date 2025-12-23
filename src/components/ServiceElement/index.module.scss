@@ -1,0 +1,46 @@
+.service {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    gap: 40px;
+}
+.servicePrice {
+    margin-right: 5px;
+}
+.serviceName {
+    color: rgb(116, 116, 116);
+}
+.addServiceBtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: floralwhite;
+    cursor: pointer;
+    transition: .4s;
+}
+.addServiceBtn:hover {
+    background: rgb(255, 236, 222);
+}
+
+@media screen and (max-width: 767px) {
+    .service {
+        flex-direction: column;
+        padding: 20px 0;
+        gap: 5px;
+    }
+    .serviceInfo {
+        font-size: 14px;
+        text-align: center;
+    }
+    .addServiceBtn {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .serviceInfo {
+        display: flex;
+        flex-direction: column;
+    }
+}
